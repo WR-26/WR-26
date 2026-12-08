@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1a,100:4fd1ff&height=200&section=header&text=WR-26&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Nguyen%20Huu%20Dung%20%7C%20Pentester&descSize=18&descAlignY=60" alt="header" />
+<img src="banner.svg" alt="WR-26 banner" width="100%" />
 
 <a href="https://wr-26.github.io"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=4FD1FF&center=true&vCenter=true&width=620&lines=Cybersecurity+Student;Web+Penetration+Tester;Security+Researcher" alt="typing" /></a>
 
