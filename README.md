@@ -15,17 +15,13 @@
 
 ## 👋 Về mình
 
-```
-Name     : Nguyễn Hữu Dũng (WR-26)
-Role     : Cybersecurity 
-Focus    : Web Pentest · Vulnerability Research 
-Location : Hà Nội, Việt Nam
-Status   : Pentest/RedTeam
-```
+<p align="center">
+<img src="terminal.svg" alt="terminal" width="100%" />
+</p>
 
 ## 🏆 Điểm nổi bật
 
-- 🥇 **Top 67 ASEAN - Top 3 USTH : Cybersecurity Student Contest Vietnam 2025** 
+- 🥇 **Top 67 ASEAN - Top 3 USTH : Cybersecurity Student Contest Vietnam 2025**
 - 🥈 **Human vs Machine 01**: hạng 6 chung cuộc trong 213 đội, hạng 2 bảng Cyborg, giải hết 151 thử thách
 - 🔎 Nghiên cứu lỗ hổng: GitHub Advisory **GHSA-j8wj-q3jc-xxjg** (WonderCMS)
 - 💼 Pentester Intern tại **VNPT-Media** (03/2026 - 06/2026)
