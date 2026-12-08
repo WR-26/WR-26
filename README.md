@@ -4,7 +4,7 @@
 
 <img src="banner.svg" alt="WR-26 banner" width="100%" />
 
-<a href="https://wr-26.github.io"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=4FD1FF&center=true&vCenter=true&width=620&lines=Cybersecurity+Student;Web+Penetration+Tester;Security+Researcher" alt="typing" /></a>
+<a href="https://wr-26.github.io"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=4FD1FF&center=true&vCenter=true&width=620&lines=Cybersecurity;Web+Penetration+Tester;Security+Researcher;RedTeam" alt="typing" /></a>
 
 <br><br>
 
@@ -22,7 +22,7 @@
 ## 🏆 Điểm nổi bật
 
 - 🥇 **Top 67 ASEAN - Top 3 USTH : Cybersecurity Student Contest Vietnam 2025**
-- 🥈 **Human vs Machine 01**: hạng 6 chung cuộc trong 213 đội, hạng 2 bảng Cyborg, giải hết 151 thử thách
+- 🥈 **Human vs Machine 01**: hạng 6 chung cuộc trong 213 đội, hạng 2 bảng Cyborg, giải hết 151/151 thử thách
 - 🔎 Nghiên cứu lỗ hổng: GitHub Advisory **GHSA-j8wj-q3jc-xxjg** (WonderCMS)
 - 💼 Pentester Intern tại **VNPT-Media** (03/2026 - 06/2026)
 - 📜 CLLMSE · CLLMSP · CNSF · IACR-VIASM Summer School
